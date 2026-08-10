@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+groq
+qdrant-client
+sentence_transformers
+pypdf
+docx
+python-docx
+python-multipart
+requests
