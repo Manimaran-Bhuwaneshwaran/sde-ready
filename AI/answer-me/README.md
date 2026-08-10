@@ -6,6 +6,8 @@ API details
 - add: accept the pdf / docx file and ingest into the system
 
 Requirements to run the application
-Python 3.x
-Pycharm (preffered)
-Docker / Qdrant vector db
+- Python 3.x
+- Pycharm (preffered)
+- Docker / Qdrant vector db
+- Groq LLM API Key
+
