@@ -1,8 +1,8 @@
 # Day 1 : 15-12-2026
 - Docker CLI basics
 - Spring boot project setup
-- Leetcode
-  1. Find All Duplicates in an Array
+- DSA Leetcode - Find All Duplicates in an Array
+  
      Time: 3 min
 
      Logic: `Set.add(T)` will return true if it's unique, else returns false.
